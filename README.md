@@ -1,58 +1,40 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light.svg">
-  <img alt="homebrew-tap" src="docs/assets/hero-light.svg" width="100%">
-</picture>
+<img src="docs/assets/hero.webp" alt="homebrew-tap" width="100%" />
 
-<br/>
+<br />
 
-<p><strong>Official Homebrew tap for installing and upgrading CLI tools published by Tendo33 across macOS and Linux.</strong></p>
+<h3>Official Homebrew tap for installing and upgrading Tendo33's cross-platform CLI tools on macOS and Linux.</h3>
 
 <p>
-  <a href="https://brew.sh/"><img src="https://img.shields.io/badge/Homebrew-Tap-F59E0B?style=flat-square&labelColor=18181B&logo=homebrew&logoColor=FFFFFF" alt="Homebrew Tap" /></a>
-  <a href="#catalog"><img src="https://img.shields.io/badge/Casks-1%20Available-27272A?style=flat-square&labelColor=18181B" alt="1 Cask Available" /></a>
-  <a href="Casks/iconkit.rb"><img src="https://img.shields.io/badge/Platforms-macOS%20%26%20Linux-27272A?style=flat-square&labelColor=18181B" alt="macOS & Linux" /></a>
-  <a href="https://goreleaser.com/"><img src="https://img.shields.io/badge/Delivery-GoReleaser-3F3F46?style=flat-square&labelColor=18181B" alt="GoReleaser" /></a>
+  <a href="https://brew.sh/"><img src="https://img.shields.io/badge/Homebrew-Tap-F59E0B?style=flat&labelColor=0D1117&logo=homebrew&logoColor=FFFFFF" alt="Homebrew Tap" /></a>
+  <a href="#catalog"><img src="https://img.shields.io/badge/Casks-1%20Available-1F2937?style=flat&labelColor=0D1117" alt="1 Cask Available" /></a>
+  <a href="Casks/iconkit.rb"><img src="https://img.shields.io/badge/Platforms-macOS%20%26%20Linux-1F2937?style=flat&labelColor=0D1117" alt="macOS & Linux" /></a>
+  <a href="https://goreleaser.com/"><img src="https://img.shields.io/badge/Delivery-GoReleaser-1F2937?style=flat&labelColor=0D1117" alt="GoReleaser" /></a>
 </p>
 
 <p>
-  <a href="#overview">Overview</a> &nbsp;&middot;&nbsp;
-  <a href="#quick-start">Quick Start</a> &nbsp;&middot;&nbsp;
-  <a href="#catalog">Catalog</a> &nbsp;&middot;&nbsp;
-  <a href="#distribution">Distribution</a> &nbsp;&middot;&nbsp;
+  <a href="#highlights">Highlights</a> &nbsp;·&nbsp;
+  <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
+  <a href="#catalog">Catalog</a> &nbsp;·&nbsp;
+  <a href="#distribution">Distribution</a> &nbsp;·&nbsp;
   <a href="#maintenance">Maintenance</a>
 </p>
+
+<br />
+
+<img src="docs/assets/showcase.webp" alt="homebrew-tap Showcase" width="100%" />
 
 </div>
 
 ---
 
-## Overview
+## Highlights
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 · One-Command Installation</h3>
-      Register the tap once with <code>brew tap Tendo33/homebrew-tap</code> or install directly in a single line via <code>brew install --cask Tendo33/homebrew-tap/iconkit</code>.
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · Cross-Platform Binaries</h3>
-      Prebuilt release archives ship for macOS (Apple Silicon &amp; Intel) and Linux (<code>arm64</code> &amp; <code>amd64</code>) with verified SHA-256 checksums pinned in each cask definition.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · Automated Release Sync</h3>
-      Cask definitions under <code>Casks/</code> are generated and updated automatically by GoReleaser whenever a new version is tagged in an upstream repository.
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · Standard Homebrew Lifecycle</h3>
-      Inspect, upgrade, and remove installed binaries cleanly using native <code>brew upgrade</code>, <code>brew uninstall</code>, and <code>brew untap</code> commands.
-    </td>
-  </tr>
-</table>
+- **One-Command Installation** — Register the tap once via `brew tap Tendo33/homebrew-tap` or install directly in a single line with `brew install --cask Tendo33/homebrew-tap/iconkit`.
+- **Cross-Platform Binaries** — Prebuilt release archives ship for macOS (Apple Silicon & Intel) and Linux (`arm64` & `amd64`) with verified SHA-256 checksums pinned in each cask definition.
+- **Automated Release Sync** — Cask definitions under `Casks/` are generated and updated automatically by GoReleaser whenever a new version tag is published upstream.
+- **Native Homebrew Lifecycle** — Inspect, upgrade, and remove installed binaries cleanly through standard `brew upgrade`, `brew uninstall`, and `brew untap` workflows.
 
 ---
 
@@ -91,13 +73,13 @@ brew install --cask Tendo33/homebrew-tap/iconkit
 ## Distribution
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#18181B', 'primaryTextColor': '#F4F4F5', 'primaryBorderColor': '#3F3F46', 'lineColor': '#71717A', 'secondaryColor': '#27272A', 'tertiaryColor': '#09090B', 'fontFamily': 'ui-sans-serif, system-ui, sans-serif'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#111827', 'primaryTextColor': '#F3F4F6', 'primaryBorderColor': '#374151', 'lineColor': '#6B7280', 'secondaryColor': '#1F2937', 'tertiaryColor': '#0D1117', 'fontFamily': 'ui-sans-serif, system-ui, sans-serif'}}}%%
 flowchart LR
     UP["Upstream Repo (Tendo33/iconkit)"] -->|"Git Tag"| GR["GoReleaser Pipeline"]
     GR -->|"Update Cask + SHA256"| TAP["Tendo33/homebrew-tap (Casks/*.rb)"]
     TAP -->|"brew install --cask"| CLI["Local Binary (macOS / Linux)"]
 
-    classDef surface fill:#18181B,stroke:#3F3F46,color:#F4F4F5,stroke-width:1.2px
+    classDef surface fill:#111827,stroke:#374151,color:#F3F4F6,stroke-width:1.2px
     classDef accent fill:#F59E0B,stroke:#F59E0B,color:#09090B,stroke-width:1.2px
     class UP,GR,CLI surface
     class TAP accent
@@ -107,39 +89,29 @@ flowchart LR
 
 ## Maintenance
 
-> [!WARNING]
-> Files under `Casks/` are auto-generated by GoReleaser during upstream releases (`DO NOT EDIT`). Manual edits to generated casks will be overwritten on the next release — open bug reports or feature requests in the corresponding source repository instead.
-
-<details>
-<summary><strong>Upgrade, Uninstall &amp; Tap Management</strong></summary>
-
-**Upgrade an installed cask:**
+### Upgrade, Uninstall & Tap Management
 
 ```bash
+# Upgrade an installed cask
 brew update
 brew upgrade --cask iconkit
-```
 
-**Uninstall a cask:**
-
-```bash
+# Uninstall a cask
 brew uninstall --cask iconkit
-```
 
-**Remove this tap:**
-
-```bash
+# Remove this tap
 brew untap Tendo33/homebrew-tap
 ```
 
-**Source repositories tracked by this tap:**
+### Tracked Source Repositories
 
-- `iconkit`: [Tendo33/iconkit](https://github.com/Tendo33/iconkit) ([Releases](https://github.com/Tendo33/iconkit/releases))
+- `iconkit` — [Tendo33/iconkit](https://github.com/Tendo33/iconkit) ([Releases](https://github.com/Tendo33/iconkit/releases))
 
-</details>
+> [!WARNING]
+> Files under `Casks/` are auto-generated by GoReleaser during upstream releases (`DO NOT EDIT`). Manual edits to generated casks will be overwritten on the next release — open bug reports or feature requests in the corresponding source repository instead.
 
 ---
 
 <div align="center">
-  <sub>Maintained via GoReleaser &middot; Published by <a href="https://github.com/Tendo33">Tendo33</a></sub>
+  <sub>Maintained via GoReleaser &nbsp;·&nbsp; Published by <a href="https://github.com/Tendo33">Tendo33</a></sub>
 </div>
