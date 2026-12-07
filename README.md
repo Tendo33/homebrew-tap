@@ -21,10 +21,6 @@
   <a href="#maintenance">Maintenance</a>
 </p>
 
-<br />
-
-<img src="docs/assets/showcase.webp" alt="homebrew-tap Showcase" width="100%" />
-
 </div>
 
 ---
