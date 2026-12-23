@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://brew.sh/"><img src="https://img.shields.io/badge/Homebrew-Tap-F59E0B?style=flat&labelColor=0D1117&logo=homebrew&logoColor=FFFFFF" alt="Homebrew Tap" /></a>
-  <a href="#catalog"><img src="https://img.shields.io/badge/Casks-1%20Available-1F2937?style=flat&labelColor=0D1117" alt="1 Cask Available" /></a>
+  <a href="#catalog"><img src="https://img.shields.io/badge/Casks-1%20Listed-1F2937?style=flat&labelColor=0D1117" alt="1 Cask Listed" /></a>
   <a href="Casks/iconkit.rb"><img src="https://img.shields.io/badge/Platforms-macOS%20%26%20Linux-1F2937?style=flat&labelColor=0D1117" alt="macOS & Linux" /></a>
   <a href="https://goreleaser.com/"><img src="https://img.shields.io/badge/Delivery-GoReleaser-1F2937?style=flat&labelColor=0D1117" alt="GoReleaser" /></a>
 </p>
@@ -22,6 +22,9 @@
 </p>
 
 </div>
+
+> [!IMPORTANT]
+> `iconkit` cannot be installed right now: its source repository and release archives are no longer publicly available, so the download in [`Casks/iconkit.rb`](Casks/iconkit.rb) returns 404. The cask file is kept for reference, and the `iconkit` commands below will work again only once a release is published.
 
 ---
 
@@ -62,7 +65,7 @@ brew install --cask Tendo33/homebrew-tap/iconkit
 
 | Cask | Version | Platforms | Description | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| `iconkit` | `0.1.0` | macOS (`arm64`, `amd64`) · Linux (`arm64`, `amd64`) | Developer-friendly CLI tool for icon processing — resize and round corners in one command | [Cask](Casks/iconkit.rb) · [Source](https://github.com/Tendo33/iconkit) · [Releases](https://github.com/Tendo33/iconkit/releases) |
+| `iconkit` (unavailable) | `0.1.0` | macOS (`arm64`, `amd64`) · Linux (`arm64`, `amd64`) | Developer-friendly CLI tool for icon processing — resize and round corners in one command | [Cask](Casks/iconkit.rb) · [Source](https://github.com/Tendo33/iconkit) · [Releases](https://github.com/Tendo33/iconkit/releases) |
 
 ---
 
